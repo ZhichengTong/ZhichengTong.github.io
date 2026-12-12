@@ -39,6 +39,8 @@
 
 1. <strong>Zhicheng Tong</strong>, Yong Li, Towards sharp regularity: Full-dimensional tori in $C^\infty$ vector fields over $\mathbb{T}^\infty$. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2306.08211]](https://doi.org/10.48550/arXiv.2306.08211)
 
+1. <strong>Zhicheng Tong</strong>, Yong Li, Lacunary Fourier spectra permit KAM theory under merely continuous perturbations. <em>Preprint</em>. [[https://doi.org/10.13140/RG.2.2.16450.41924]](https://doi.org/10.13140/RG.2.2.16450.41924)
+
 1. Aihua Fan, Yong Li, <strong>Zhicheng Tong</strong>, From iterated cohomological equations to weighted Birkhoff averages and ergodic series: Towards general dynamical systems. <em>Preprint</em>. [[https://doi.org/10.13140/RG.2.2.20380.86405](https://doi.org/10.13140/RG.2.2.20380.86405)]
 
 1. <strong>Zhicheng Tong</strong>, Yong Li, Laskar's frequency map analysis revisited. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2608.02182]](https://doi.org/10.48550/arXiv.2608.02182)
