@@ -33,8 +33,7 @@
 1. Chang Liu, <strong>Zhicheng Tong</strong>, Yong Li, Infinite-dimensional Moser's Theorem. To appear in <em>Acta Math. Sin. (Engl. Ser.)</em>.
 
 #### Submitted
-1. <strong>Zhicheng Tong</strong>, Yuxuan Qin, Yong Li, Proof of the Poincaré resonance conjecture. <em>Preprint</em>. [[
-https://doi.org/10.48550/arXiv.2612.28524]](https://doi.org/10.48550/arXiv.2612.28524)
+1. <strong>Zhicheng Tong</strong>, Yuxuan Qin, Yong Li, Proof of the Poincaré resonance conjecture. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2612.28524]](https://doi.org/10.48550/arXiv.2612.28524)
   
 1. <strong>Zhicheng Tong</strong>, Yong Li, Optimal rates of uniform convergence for weighted Birkhoff averages via almost all rotations. <em>Preprint</em>.
 [[https://doi.org/10.48550/arXiv.2607.06907]](https://doi.org/10.48550/arXiv.2607.06907)
