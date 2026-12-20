@@ -50,7 +50,7 @@
 
 1. <strong>Zhicheng Tong</strong>, Yong Li, Complete characterization of planar $C^1$ linearizability and optimal conjugacy regularity. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2609.21233]](https://doi.org/10.48550/arXiv.2609.21233)
 
-1. <strong>Zhicheng Tong</strong>, Yong Li, Nonpersistence of full-dimensional tori with polynomial decay in nonlinear Schrödinger equations. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2610.22072]](https://doi.org/10.48550/arXiv.2610.22072)
+1. <strong>Zhicheng Tong</strong>, Yong Li, What is the fate of full-dimensional tori with polynomial decay in nonlinear Schr\"odinger equations? <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2610.22072]](https://doi.org/10.48550/arXiv.2610.22072)
 
 1. <strong>Zhicheng Tong</strong>, Yong Li, Xuefeng Zhao, KAM theory for contact Hamiltonian systems. <em>Preprint</em>. [[https://doi.org/10.13140/RG.2.2.12100.39046]](https://doi.org/10.13140/RG.2.2.12100.39046)
 
