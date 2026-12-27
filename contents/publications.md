@@ -34,6 +34,7 @@
 
 #### Submitted
 1. <strong>Zhicheng Tong</strong>, Yong Li, From a chaotic past to renewal: When order comes from infinity. <em>Preprint</em>. [[https://doi.org/10.13140/RG.2.2.26526.57922]](https://doi.org/10.13140/RG.2.2.26526.57922)
+**Videos.** I have created [five short videos](https://zhichengtong.github.io/From-a-chaotic-past-to-renewal-When-order-comes-from-infinity/) to accompany this paper. The first draws on ancient Chinese mythology to illustrate the motivation behind our work. The other four explain the four figures in the paper, one by one. Both music-only and narrated versions are available. I hope you enjoy them!
 
 1. <strong>Zhicheng Tong</strong>, Yuxuan Qin, Yong Li, Proof of the Poincaré resonance conjecture. <em>Preprint</em>. [[https://doi.org/10.48550/arXiv.2612.28524]](https://doi.org/10.48550/arXiv.2612.28524)
   
